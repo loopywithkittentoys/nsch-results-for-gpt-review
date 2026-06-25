@@ -1,0 +1,21 @@
+"primary_profile_label","domain","lca_neighborhood_amenities_3plus","lca_supportive_neighborhood","lca_safe_school","lca_parent_child_communication","lca_caregiver_emotional_support","lca_family_resilience","lca_family_problem_talk","lca_regular_bedtime","lca_physical_activity_4plus","lca_lower_screen","lca_adequate_sleep","lca_parent_event","lca_extracurricular","lca_volunteering"
+"Class 4: Limited-asset","contextual",0.557053134184288,0.171240694591098,0.786177602267695,,,,,,,,,,,
+"Class 4: Limited-asset","relational",,,,0.134174737556029,0.540317871832438,0,0.227399273414008,,,,,,,
+"Class 4: Limited-asset","routine_regulatory",,,,,,,,0.330048889052411,0.179089050553888,0.096990880129565,0.343677494460052,,,
+"Class 4: Limited-asset","structured_participatory",,,,,,,,,,,,0.341718613173335,0.447219712066156,0.131480756490108
+"Class 3: Relational/contextual rich","contextual",0.508043086230449,0.418501960610224,0.899875489963806,,,,,,,,,,,
+"Class 3: Relational/contextual rich","relational",,,,0.379960871357889,0.684646370035813,0.941990148619283,1,,,,,,,
+"Class 3: Relational/contextual rich","routine_regulatory",,,,,,,,0.735054332159659,0.250181722951514,0.308653325180162,0.531754250413091,,,
+"Class 3: Relational/contextual rich","structured_participatory",,,,,,,,,,,,0.401959145393871,0.240160933631263,0.11498876854386
+"Class 5: Routine/participatory structured","contextual",0.525691341808632,0.448893280083895,0.931888240909772,,,,,,,,,,,
+"Class 5: Routine/participatory structured","relational",,,,0.250980862400741,0.740646223764352,0,0.194744658782913,,,,,,,
+"Class 5: Routine/participatory structured","routine_regulatory",,,,,,,,0.873676320298397,0.448764334550105,0.399339388985015,0.605077447547011,,,
+"Class 5: Routine/participatory structured","structured_participatory",,,,,,,,,,,,0.799695829311081,0.728804977337082,0.330636318882709
+"Class 2: Mixed profile","contextual",0.593591717839433,0.435323366953698,0.89556597711229,,,,,,,,,,,
+"Class 2: Mixed profile","relational",,,,0.462652844667491,0.829270015646467,0.900528796017128,1,,,,,,,
+"Class 2: Mixed profile","routine_regulatory",,,,,,,,0.732497908618337,0.38142652659222,0.361604731786416,0.559490622257478,,,
+"Class 2: Mixed profile","structured_participatory",,,,,,,,,,,,0.952191606262549,1,0.390899120819045
+"Class 1: Broadly asset-rich","contextual",0.667338001157624,0.750182627934111,0.986242267701816,,,,,,,,,,,
+"Class 1: Broadly asset-rich","relational",,,,0.667832498718526,0.919685103282235,0.99339982543026,1,,,,,,,
+"Class 1: Broadly asset-rich","routine_regulatory",,,,,,,,0.993586530988378,0.626154479940936,0.597606638252743,0.799315633675056,,,
+"Class 1: Broadly asset-rich","structured_participatory",,,,,,,,,,,,0.962327296948622,0.885509285160395,0.490905114502264

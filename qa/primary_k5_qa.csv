@@ -1,0 +1,2 @@
+"primary_solution","assignment_rows","expected_lca_rows","missing_aid","missing_profile","critical_model_failures","noncritical_model_failures","prediction_rows","prediction_min","prediction_max","ci_low_min","ci_high_max","out_of_bounds_predictions","out_of_bounds_ci"
+"k5",8704,8704,0,0,0,0,110,0.103091297290586,0.876872376007629,0.0496504424708637,0.910968795115331,0,0

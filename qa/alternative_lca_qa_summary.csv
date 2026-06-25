@@ -1,0 +1,3 @@
+"scenario_id","selected_classes","assignment_rows","expected_rows","missing_aid","missing_profile","model_failures","prediction_min","prediction_max","ci_low_min","ci_high_max"
+"broader_medb_primary_assets",4,10635,10635,0,0,0,0.176081636156784,0.805873711761713,0.1362244083625,0.828614703034488
+"narrow_meb_plus_school_engagement",4,8703,8703,0,0,0,0.199571432839272,0.807520903188896,0.138245629668558,0.829976736052145

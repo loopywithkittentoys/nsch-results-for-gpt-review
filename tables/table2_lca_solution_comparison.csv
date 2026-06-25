@@ -1,0 +1,4 @@
+"classes","BIC","aBIC","entropy","replicated_best_loglikelihood","smallest_modal_unweighted_n","smallest_modal_weighted_prop","mean_average_posterior_probability","duplicate_label_count","draft_labels","BIC_delta","recommended_primary","recommended_role"
+4,132238.817,132051.325,0.777,TRUE,746,0.0892006120191865,0.840059704572717,0,"Limited-asset, Relational/contextual rich, Routine/participatory structured, Broadly asset-rich",431.796000000002,FALSE,"Parsimony/theory sensitivity candidate"
+5,131987.642,131752.483,0.699,TRUE,724,0.0886013664303432,0.789618009242338,0,"Limited-asset, Relational/contextual rich, Routine/participatory structured, Mixed profile, Broadly asset-rich",180.620999999985,TRUE,"Recommended primary candidate"
+6,131807.021,131524.195,0.663,TRUE,687,0.0790544196841274,0.755068638227079,1,"Limited-asset, Relational/contextual rich, Routine/participatory structured, Mixed profile, Broadly asset-rich",0,FALSE,"BIC-preferred sensitivity candidate"

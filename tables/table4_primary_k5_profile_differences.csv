@@ -1,0 +1,16 @@
+"outcome","profile","reference_level","adjusted_probability","absolute_difference","absolute_difference_conf.low_approx","absolute_difference_conf.high_approx"
+"curiosity_met","Class 4: Limited-asset","Class 4: Limited-asset",0.479178960747298,0,-0.0903837128489207,0.0903837128489207
+"curiosity_met","Class 3: Relational/contextual rich","Class 4: Limited-asset",0.592460012698821,0.113281051951523,0.0369747986290127,0.189587305274034
+"curiosity_met","Class 5: Routine/participatory structured","Class 4: Limited-asset",0.710712444384645,0.231533483637347,0.148780024832177,0.314286942442517
+"curiosity_met","Class 2: Mixed profile","Class 4: Limited-asset",0.748312378074815,0.269133417327517,0.197194585841204,0.341072248813829
+"curiosity_met","Class 1: Broadly asset-rich","Class 4: Limited-asset",0.814391462114143,0.335212501366845,0.265357007555701,0.40506799517799
+"persistence_met","Class 4: Limited-asset","Class 4: Limited-asset",0.370832123933937,0,-0.0916539643677449,0.0916539643677449
+"persistence_met","Class 3: Relational/contextual rich","Class 4: Limited-asset",0.483143549552559,0.112311425618622,0.0368587797575818,0.187764071479663
+"persistence_met","Class 5: Routine/participatory structured","Class 4: Limited-asset",0.517829025581264,0.146996901647327,0.0585923262242752,0.235401477070379
+"persistence_met","Class 2: Mixed profile","Class 4: Limited-asset",0.560972316152661,0.190140192218724,0.115564277988508,0.264716106448941
+"persistence_met","Class 1: Broadly asset-rich","Class 4: Limited-asset",0.710418992944958,0.339586869011021,0.267801072459726,0.411372665562315
+"self_regulation_met","Class 4: Limited-asset","Class 4: Limited-asset",0.185613063204709,0,-0.0650204252530852,0.0650204252530852
+"self_regulation_met","Class 3: Relational/contextual rich","Class 4: Limited-asset",0.390811036459799,0.20519797325509,0.144920246529499,0.265475699980682
+"self_regulation_met","Class 5: Routine/participatory structured","Class 4: Limited-asset",0.378864568598654,0.193251505393945,0.119673380259202,0.266829630528688
+"self_regulation_met","Class 2: Mixed profile","Class 4: Limited-asset",0.414199323097655,0.228586259892946,0.167551902357609,0.289620617428283
+"self_regulation_met","Class 1: Broadly asset-rich","Class 4: Limited-asset",0.57562774974742,0.390014686542711,0.332373271641463,0.447656101443958
